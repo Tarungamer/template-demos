@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Visit us | Ember & Thyme</title>
+<meta name="claude:search" content="Ember restaurant template contact page: address, map, opening hours, phone and a contact form for private dining and events.">
+<meta name="description" content="Find Ember & Thyme, see our opening hours, or ask about private dining.">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="index.html"><img src="images/favicon.svg" alt="" width="36" height="36"> Ember &amp; Thyme</a>
+    <button class="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M3 6h16M3 11h16M3 16h16" stroke="currentColor" stroke-width="2"/></svg></button>
+    <nav class="nav" id="nav"><a href="index.html">Home</a><a href="menu.html">Menu</a><a href="about.html">Our story</a><a href="contact.html" aria-current="page">Visit us</a><a class="btn" href="reservations.html">Book a table</a></nav>
+  </div>
+</header>
+<main>
+
+<section class="page-head"><div class="wrap"><span class="eyebrow">Visit us</span><h1>Come say hello</h1><p class="lead" style="color:#c9d3c8">Questions, events or private dining: we usually reply the same day.</p></div></section>
+<section class="band">
+  <div class="wrap split" style="align-items:start">
+    <div style="display:grid;gap:24px">
+      <img src="images/map.svg" alt="Map showing the restaurant next to Market Square" width="800" height="500" style="border-radius:22px">
+      <div class="panel">
+        <h3>Ember &amp; Thyme</h3>
+        <p class="muted" style="margin:0">14 Market Square, Riverside<br><a href="tel:+15550142290">+1 (555) 014-2290</a><br><a href="mailto:hello@emberandthyme.com">hello@emberandthyme.com</a></p>
+      </div>
+      <div class="panel"><h3>Opening hours</h3><table class="hours" aria-label="Opening hours"></table></div>
+    </div>
+    <form class="form panel">
+      <h2 style="font-size:30px">Send us a message</h2>
+      <div class="row"><label>Name<input name="name" autocomplete="name" required></label><label>Email<input name="email" type="email" autocomplete="email" required></label></div>
+      <label>Topic<select name="topic"><option>General question</option><option>Private dining (up to 24)</option><option>Event or party</option><option>Gift vouchers</option><option>Jobs</option></select></label>
+      <label>Message<textarea name="message" required></textarea></label>
+      <button class="btn" type="submit">Send message</button>
+      <p class="ok" role="status">Thanks! Your message is on its way. We'll reply soon.</p>
+    </form>
+  </div>
+</section>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <div class="cols">
+      <div><a class="logo" href="index.html"><img src="images/favicon.svg" alt="" width="36" height="36"> Ember &amp; Thyme</a><p>Seasonal plates cooked over oak and ember, in the heart of the old market.</p></div>
+      <div><h4>Visit</h4><p>14 Market Square, Riverside<br><a href="tel:+15550142290">+1 (555) 014-2290</a><a href="mailto:hello@emberandthyme.com">hello@emberandthyme.com</a></p></div>
+      <div><h4>Explore</h4><a href="menu.html">Menu</a><a href="reservations.html">Book a table</a><a href="about.html">Our story</a><a href="contact.html">Private dining</a></div>
+      <div><h4>Follow</h4><a href="#">Instagram</a><a href="#">Facebook</a><a href="#">TikTok</a></div>
+    </div>
+    <div class="legal"><span>&copy; <span class="year">2026</span> Ember &amp; Thyme. All rights reserved.</span><span>Prices include tax. Please tell us about any allergies.</span></div>
+  </div>
+</footer>
+<script src="js/menu-data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

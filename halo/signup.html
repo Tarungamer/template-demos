@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Start your free trial | Halo</title>
+<meta name="claude:search" content="Halo, a SaaS and startup landing page website template with home, features, pricing, about, contact and sign up pages. Visitors read product features with app screenshots, compare plans with a monthly or yearly price switch, read FAQs and start a free trial. Clean white design with green brand colour and lime highlights, like a modern project management app's website.">
+<meta name="description" content="Create your Halo account.">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script>try{const t=localStorage.getItem("halo-theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="index.html"><img src="images/favicon.svg" alt="" width="32" height="32"><span data-b="name">Halo</span></a>
+    <nav class="nav" id="nav"><a href="features.html">Features</a><a href="pricing.html">Pricing</a><a href="about.html">About</a><a href="contact.html">Contact</a><div class="end"><a class="btn ghost small" href="signup.html?mode=signin">Sign in</a><a class="btn small" data-signup href="signup.html">Start free trial</a></div></nav>
+    <button class="icon-btn theme-btn" type="button" aria-label="Switch light or dark mode"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z" fill="currentColor"/></svg></button>
+    <button class="icon-btn menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><svg width="20" height="20" viewBox="0 0 22 22" aria-hidden="true"><path d="M3 7h16M3 15h16" stroke="currentColor" stroke-width="2"/></svg></button>
+  </div>
+</header>
+<main>
+
+<section class="auth">
+  <div class="auth-main">
+    <form class="form" data-thanks="Account created! Check your email to confirm your address.">
+      <div class="tabs" role="tablist"><button type="button" role="tab" data-mode="signup">Sign up</button><button type="button" role="tab" data-mode="signin">Sign in</button></div>
+      <h2 id="auth-title" style="font-size:32px;margin:12px 0 0">Start your free trial</h2>
+      <p class="muted" data-only="signup" style="margin:0">No credit card needed. Cancel any time.</p>
+      <button class="social-btn" type="button"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M22.5 12.3c0-.8-.1-1.5-.2-2.2H12v4.2h5.9a5 5 0 0 1-2.2 3.3v2.7h3.6c2-1.9 3.2-4.7 3.2-8"/><path fill="#34A853" d="M12 23c3 0 5.5-1 7.3-2.7l-3.6-2.7c-1 .7-2.2 1-3.7 1-2.9 0-5.3-1.9-6.2-4.5H2.1v2.8A11 11 0 0 0 12 23"/><path fill="#FBBC05" d="M5.8 14.1a6.6 6.6 0 0 1 0-4.2V7.1H2.1a11 11 0 0 0 0 9.8z"/><path fill="#EA4335" d="M12 5.4c1.6 0 3 .6 4.2 1.6l3.1-3.1A11 11 0 0 0 2.1 7.1l3.7 2.8C6.7 7.3 9.1 5.4 12 5.4"/></svg>Continue with Google</button>
+      <div class="or">or with email</div>
+      <label data-only="signup">Full name<input name="name" autocomplete="name" required></label>
+      <label>Work email<input type="email" name="email" autocomplete="email" required></label>
+      <label>Password<input type="password" name="password" minlength="8" required></label>
+      <div class="row-between" data-only="signin"><label class="check"><input type="checkbox" name="remember"> Remember me</label><a href="#">Forgot password?</a></div>
+      <label class="check" data-only="signup"><input type="checkbox" name="terms" required> I agree to the <a href="#">Terms</a> and <a href="#">Privacy policy</a></label>
+      <button class="btn wide" id="auth-submit" type="submit">Create account</button>
+    </form>
+  </div>
+  <div class="auth-side">
+    <h2 style="font-size:clamp(28px,3vw,40px)">Join 12,000+ teams who run calmer projects with <span data-b="name">Halo</span></h2>
+    <div id="side-quote"></div>
+  </div>
+</section>
+</main>
+
+<script src="js/site-data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

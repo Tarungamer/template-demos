@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Properties | Keystone Realty</title>
+<meta name="claude:search" content="Keystone, a real estate agency website template with home, property listings, property detail, about and contact pages. Visitors browse illustrated homes for sale and rent, filter listings, open a property with a gallery and mortgage calculator, and send an enquiry. Deep teal and coral design, like a modern realtor or property agency site.">
+<meta name="description" content="Browse every home for sale and rent.">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="index.html"><svg viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="9" fill="#0e3b43"/><path d="M7 17 L17 8 L27 17 V26 H7z" fill="#fff"/><rect x="14" y="18" width="6" height="8" fill="#ff6b4a"/></svg> Keystone Realty</a>
+    <button class="menu" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M3 6h16M3 11h16M3 16h16" stroke="currentColor" stroke-width="2"/></svg></button>
+    <nav class="nav" id="nav"><a href="index.html">Home</a><a href="listings.html" aria-current="page">Properties</a><a href="about.html">About</a><a href="contact.html">Contact</a><a class="btn" href="contact.html">Book a viewing</a></nav>
+  </div>
+</header>
+<main>
+
+<section class="pagehead"><div class="wrap"><h1>Properties</h1><p>Every home we have on the market, updated daily.</p></div></section>
+<section class="band">
+  <div class="wrap">
+    <div class="filters">
+      <div class="chips" role="group" aria-label="Sale or rent">
+        <button class="chip" data-v="all" aria-pressed="true">All</button>
+        <button class="chip" data-v="sale" aria-pressed="false">For sale</button>
+        <button class="chip" data-v="rent" aria-pressed="false">For rent</button>
+      </div>
+      <label>Type<select id="f-type"></select></label>
+      <label>Area<select id="f-area"></select></label>
+      <label>Max price<input id="f-max" type="number" inputmode="numeric" placeholder="Any" min="0" step="1000"></label>
+      <label>Sort<select id="f-sort"><option value="new">Newest</option><option value="low">Price, low to high</option><option value="high">Price, high to low</option></select></label>
+      <button class="btn ghost" id="reset" type="button">Clear</button>
+    </div>
+    <p class="muted" id="count"></p>
+    <div class="grid" id="list"></div>
+  </div>
+</section>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <div>
+      <div>
+        <a class="logo" href="index.html" style="color:#fff"><svg viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="9" fill="#0e3b43"/><path d="M7 17 L17 8 L27 17 V26 H7z" fill="#fff"/><rect x="14" y="18" width="6" height="8" fill="#ff6b4a"/></svg> Keystone Realty</a>
+        <p style="margin-top:14px">Helping families buy, sell and rent homes across the city since 2012.</p>
+      </div>
+      <div><h4>Explore</h4><ul><li><a href="listings.html">All properties</a></li><li><a href="about.html">About us</a></li><li><a href="contact.html">Book a viewing</a></li></ul></div>
+      <div><h4>Services</h4><ul><li><a href="listings.html">Buy a home</a></li><li><a href="contact.html">Sell your home</a></li><li><a href="listings.html">Rent a home</a></li></ul></div>
+      <div><h4>Office</h4><ul><li>12 Market Street, Suite 4</li><li>+1 (555) 014 2290</li><li>hello@keystone.example</li></ul></div>
+    </div>
+    <div class="base"><span>&copy; <span id="year">2026</span> Keystone Realty. All rights reserved.</span><span>Sample content for the Keystone template.</span></div>
+  </div>
+</footer>
+<script src="js/listings-data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
